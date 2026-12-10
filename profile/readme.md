@@ -69,7 +69,7 @@ Please view [Proposing a New Standard](https://view.monday.com/18182102678-0673f
 Contact hpikus@irionline.org if you want to submit a standard for consideration or join any open discussion.
 
 ## Standards Authority Spectrum
-<img width="937" height="1066" alt="Standard Authority" src="https://github.com/user-attachments/assets/304b43b3-a324-44af-b6e8-380f38e02dae" />
+<img width="1700" height="2200" alt="Standards_Authority_Spectrum" src="https://github.com/user-attachments/assets/3fed2989-61bb-469f-a8c3-e582ba28e1ae" />
 
 
 ## How to engage, contribute, and give feedback
