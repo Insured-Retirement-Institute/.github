@@ -39,12 +39,12 @@ All standards have a corresponding repository where work **in progress** documen
 - [Fund Transfer](https://specs.dfa.irionline.org/api-viewer.html?api=fundtransfer&version=v2)
 - [Beneficiary Replacement](https://specs.dfa.irionline.org/api-viewer.html?api=beneficiaryreplacement&version=v1)
 - [Document Processing](https://specs.dfa.irionline.org/api-viewer.html?api=documentprocessing&version=v1)
+- [Ceding Data](https://github.com/Insured-Retirement-Institute/Ceding-Carrier-Data)
+- [Arrangements](https://github.com/Insured-Retirement-Institute/Arrangements)
 
 ### Specifications under development
-- [Ceding Data](https://github.com/Insured-Retirement-Institute/Ceding-Carrier-Data)
 - [New Business and Renewal Rates](https://github.com/Insured-Retirement-Institute/New-Business-and-Renewal-Rates)
 - [Book of Business](https://github.com/Insured-Retirement-Institute/Book-of-Business)
-- [Arrangements](https://github.com/Insured-Retirement-Institute/Arrangements)
 - [Paperless Replacements Phase 2](https://github.com/Insured-Retirement-Institute/Paperless-Replacement-Phase-2)
 - [Non-Financial Transactions](https://github.com/Insured-Retirement-Institute/Non-Financial-Transactions)
 
